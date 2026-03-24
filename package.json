@@ -1,0 +1,8 @@
+{
+  "name": "mosque-site",
+  "version": "1.0.0",
+  "description": "جامع الرحمة — موقع التبرعات",
+  "dependencies": {
+    "stripe": "^14.0.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "progress": 18,
+  "whatsapp": "+352 661 400 511",
+
+  "bank": {
+    "beneficiary": "Abdulmajid Alshalal",
+    "iban": "LT04 3250 0040 8591 2664",
+    "bic": "REVOLT21",
+    "reference": "Donation - Ar-Rahma Mosque"
+  },
+
+  "paypal": {
+    "paypalMe": "https://www.paypal.me/YOURPAYPALME"
+  },
+
+  "updates": [
+    {
+      "date": "2026-02-26",
+      "title": "بدء أعمال الأساسات",
+      "text": "تم البدء بأعمال الحفر وتجهيز القواعد، وسيتم نشر صور دورية لمراحل التقدم."
+    }
+  ],
+
+  "gallery": [
+    { "image": "uploads/site-1.jpg", "caption": "متابعة العمل في الموقع" },
+    { "image": "uploads/site-2.jpg", "caption": "لوحة المشروع" },
+    { "image": "uploads/site-3.jpg", "caption": "تجهيز الحديد" },
+    { "image": "uploads/site-4.jpg", "caption": "صور إضافية من الموقع" },
+    { "image": "uploads/site-5.jpg", "caption": "التحضير للمرحلة القادمة" }
+  ]
+}

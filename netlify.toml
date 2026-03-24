@@ -1,0 +1,28 @@
+[build]
+  publish   = "."
+  functions = "netlify/functions"
+
+# Stripe Webhook — يحتاج الـ raw body
+[functions."stripe-webhook"]
+  included_files = []
+
+[[redirects]]
+  from   = "/api/*"
+  to     = "/.netlify/functions/:splat"
+  status = 200
+
+# صفحة نجاح الدفع
+[[redirects]]
+  from   = "/success.html"
+  to     = "/success.html"
+  status = 200
+
+# SPA fallback
+[[redirects]]
+  from   = "/*"
+  to     = "/index.html"
+  status = 200
+
+[dev]
+  command = "npx netlify-cli dev"
+  port    = 8888

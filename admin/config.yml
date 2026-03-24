@@ -1,0 +1,46 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "uploads"
+public_folder: "/uploads"
+
+publish_mode: simple
+
+collections:
+  - name: "site"
+    label: "Site Content"
+    files:
+      - file: "content/site.json"
+        label: "Main Content (site.json)"
+        name: "site_json"
+        format: "json"
+        fields:
+          - { label: "WhatsApp", name: "whatsapp", widget: "string" }
+          - { label: "Progress (%)", name: "progress", widget: "number", min: 0, max: 100, value_type: "int" }
+
+          - label: "Bank"
+            name: "bank"
+            widget: "object"
+            fields:
+              - { label: "Beneficiary", name: "beneficiary", widget: "string" }
+              - { label: "IBAN", name: "iban", widget: "string" }
+              - { label: "BIC", name: "bic", widget: "string" }
+              - { label: "Reference", name: "reference", widget: "string" }
+
+          - label: "Updates"
+            name: "updates"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Date", name: "date", widget: "string", hint: "مثال: 2026-03-01" }
+              - { label: "Text", name: "text", widget: "text" }
+
+          - label: "Gallery"
+            name: "gallery"
+            widget: "list"
+            fields:
+              - { label: "Image", name: "image", widget: "image" }
+              - { label: "Caption", name: "caption", widget: "string" }
+
+          - { label: "Cover Image", name: "cover", widget: "image", required: false }
